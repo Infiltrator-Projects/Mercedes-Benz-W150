@@ -1,0 +1,119 @@
+{
+  "id": "900000150",
+  "repo": "Mercedes-Benz-W150",
+  "pack": "W150",
+  "series": 150,
+  "brand": "MB",
+  "mark": "W150",
+  "title": "Mercedes-Benz W150",
+  "note": "Mercedes-Benz W150 covers 1 configuration with in-game availability spanning 1938–1943. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W150 covers 1 configuration with in-game availability spanning 1938–1943. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 8,
+  "vehicles": {
+    "w150_770": {
+      "name": "Mercedes-Benz 770 (W150)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.59409 0.92400 2.68900",
+        "$LIGHT_FORWARD -0.59409 0.92400 2.68900",
+        "$LIGHT_BACKWARD 0.65619 0.59000 -2.89000",
+        "$LIGHT_BACKWARD -0.65619 0.59000 -2.89000",
+        "$NAME_STR \"Mercedes-Benz 770 (W150)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 169",
+        "$MOVEMENT_EMPTY_WEIGHT 3.400",
+        "$RESOURCE_CAPACITY 6",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1938 1943",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 6,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gears": [
+        30.0,
+        55.0,
+        87.0,
+        130.0,
+        170.0
+      ],
+      "source": {
+        "main": "8d19a290f0cff291a9ca4c50",
+        "lod1": "99a5d961e4aaefe1abad6fd8"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
