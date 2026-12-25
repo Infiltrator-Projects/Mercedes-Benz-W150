@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W150](previewimage.png)
 
+## History
+
+The second generation of the **770 Großer Mercedes** appeared in 1938. Its predecessor, the W07, had been introduced at the beginning of the decade. The new W150 retained the imposing proportions and 7.7-litre straight-eight, but adopted an oval-tube frame, independent front suspension and a De Dion rear axle with coil springs.
+
+With the mechanically driven supercharger engaged, the engine developed 230 PS. Much of that power went towards moving an exceptionally large car, often fitted with elaborate, individually finished bodywork. Mercedes-Benz built just 88 examples of the W150 between 1938 and 1943.
+
+The car’s history is inseparable from its use by the Nazi regime. Adolf Hitler and other senior officials appeared in open examples at public events, where the cars became part of the regime’s propaganda. One surviving 770 in the Canadian War Museum has been the subject of extensive research into its ownership and wartime use.
+
 ## Installation
 
 1. [Download 900000150.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W150/raw/refs/heads/main/production/900000150.zip).
