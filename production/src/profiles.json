@@ -1,0 +1,39 @@
+{
+  "kind": "car",
+  "map": {
+    "w150_770": "x150"
+  },
+  "profiles": {
+    "x150": {
+      "side": [
+        81,
+        71,
+        45,
+        68,
+        56,
+        57,
+        64,
+        51,
+        104,
+        48,
+        113,
+        36,
+        129,
+        32,
+        166,
+        31,
+        178,
+        34,
+        182,
+        45,
+        186,
+        62,
+        194,
+        70
+      ],
+      "references": [
+        "https://wallpapermacdonald.blogspot.com/2021/04/mercedes-benz-770-pullman-limousine.html"
+      ]
+    }
+  }
+}

@@ -14,8 +14,8 @@ The car’s history is inseparable from its use by the Nazi regime. Adolf Hitler
 
 ## Installation
 
-1. [Download 900000150.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W150/raw/refs/heads/main/production/900000150.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000150.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-W150/raw/refs/heads/main/production/900000150.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000150/workshopconfig.ini`.
 
 ## Vehicles
